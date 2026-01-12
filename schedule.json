@@ -1,0 +1,50 @@
+{
+  "timezone": "America/Cancun",
+  "classes": [
+    {
+      "id": "pilates-mat-mon-7am",
+      "title": "Pilates Mat",
+      "coach": "Ana",
+      "weekDay": 1,
+      "startTime": "07:00",
+      "endTime": "07:50",
+      "totalSpots": 20
+    },
+    {
+      "id": "yoga-tue-8am",
+      "title": "Yoga",
+      "coach": "Sofía",
+      "weekDay": 2,
+      "startTime": "08:00",
+      "endTime": "08:50",
+      "totalSpots": 18
+    },
+    {
+      "id": "funcional-wed-7pm",
+      "title": "Funcional",
+      "coach": "Luis",
+      "weekDay": 3,
+      "startTime": "19:00",
+      "endTime": "19:50",
+      "totalSpots": 22
+    },
+    {
+      "id": "barre-thu-6pm",
+      "title": "Barré",
+      "coach": "María",
+      "weekDay": 4,
+      "startTime": "18:00",
+      "endTime": "18:50",
+      "totalSpots": 18
+    },
+    {
+      "id": "pilates-mat-sat-9am",
+      "title": "Pilates Mat",
+      "coach": "Ana",
+      "weekDay": 6,
+      "startTime": "09:00",
+      "endTime": "09:50",
+      "totalSpots": 20
+    }
+  ]
+}

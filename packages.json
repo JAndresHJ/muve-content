@@ -1,0 +1,58 @@
+{
+  "packages": [
+    {
+      "id": "primer-paso",
+      "name": "Primer Paso",
+      "description": "Perfecto para descubrir tu pasión por el movimiento. Experimenta todas nuestras disciplinas sin compromisos a largo plazo. Ideal para quienes buscan flexibilidad y quieren conocer la comunidad Muve.",
+      "total_classes": 1,
+      "price_mxn": 180,
+      "validity_days": 30,
+      "stripe_price_id": "price_1234567890_primer_paso",
+      "variant": "default",
+      "summary": ["1 clase o clase muestra", "Válido por 30 días"],
+      "features": [
+        "Acceso a todas las clases (Pilates Mat, Funcional, Yoga Yin)",
+        "Libertad total para reservar",
+        "Sin compromiso mensual"
+      ],
+      "ctaText": "Comenzar ahora"
+    },
+    {
+      "id": "constancia",
+      "name": "Constancia",
+      "description": "Para quienes entienden que la transformación requiere constancia. El equilibrio perfecto entre compromiso y flexibilidad, diseñado para construir tu rutina de bienestar.",
+      "total_classes": 8,
+      "price_mxn": 1362,
+      "validity_days": 30,
+      "stripe_price_id": "price_1234567890_constancia",
+      "variant": "featured",
+      "summary": ["8 clases incluidas", "Válido por 30 días"],
+      "features": [
+        "Mejor precio por clase",
+        "Tiempo extra para usar tus clases",
+        "Prioridad en reservas populares",
+        "Acompañamiento personalizado"
+      ],
+      "ctaText": "Elegir plan",
+      "isMostPopular": true
+    },
+    {
+      "id": "poder-total",
+      "name": "Poder Total",
+      "description": "Para los verdaderos amantes del fitness boutique. Máxima flexibilidad con el mejor precio por clase. Tu pasaporte completo a una transformación integral cuerpo y mente.",
+      "total_classes": 16,
+      "price_mxn": 2100,
+      "validity_days": 60,
+      "stripe_price_id": "price_1234567890_poder_total",
+      "variant": "default",
+      "summary": ["16 clases incluidas", "Válido por 60 días"],
+      "features": [
+        "Precio más bajo por clase individual",
+        "Máxima flexibilidad de horarios",
+        "Acceso prioritario a clases nuevas",
+        "Invitaciones a eventos especiales"
+      ],
+      "ctaText": "Reservar ahora"
+    }
+  ]
+}

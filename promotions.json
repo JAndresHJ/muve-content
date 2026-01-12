@@ -1,0 +1,63 @@
+{
+  "promotions": [
+    {
+      "id": "primera-experiencia",
+      "name": "Primera Experiencia",
+      "description": "¡Tu primera clase en Muve por solo $99 MXN! Descubre por qué somos el estudio favorito de quienes buscan bienestar real. Una experiencia que cambiará tu perspectiva del fitness. No dejes pasar esta oportunidad única.",
+      "total_classes": 1,
+      "price_mxn": 99,
+      "validity_days": 30,
+      "stripe_price_id": "price_1234567890_primera_experiencia",
+      "variant": "promo",
+      "summary": ["Tu primera clase", "Solo nuevos estudiantes"],
+      "features": [
+        "Válido solo para nuevos estudiantes",
+        "Incluye mat y toalla premium",
+        "Asesoramiento personalizado post-clase",
+        "Regalo de bienvenida"
+      ],
+      "ctaText": "Reservar mi primera clase",
+      "badge": "¡Solo $99!",
+      "isLimited": true
+    },
+    {
+      "id": "semana-prueba",
+      "name": "Semana de Prueba",
+      "description": "Vive la experiencia completa Muve durante una semana. Clases ilimitadas para que descubras tu disciplina favorita y sientas la energía de nuestra comunidad. Perfecto para comprometerte con tu bienestar. Solo por tiempo limitado.",
+      "total_classes": 999,
+      "price_mxn": 399,
+      "validity_days": 7,
+      "stripe_price_id": "price_1234567890_semana_prueba",
+      "variant": "promo",
+      "summary": ["Clases ilimitadas por 7 días", "Solo por tiempo limitado"],
+      "features": [
+        "7 días de clases ilimitadas",
+        "Acceso a todas las disciplinas",
+        "Plan nutricional de cortesía",
+        "Evaluación física incluida"
+      ],
+      "ctaText": "Comenzar mi semana",
+      "badge": "¡Semana completa!",
+      "isLimited": true
+    },
+    {
+      "id": "trae-amiga",
+      "name": "Trae a tu Mejor Amiga",
+      "description": "Comparte la magia de Muve con tu persona favorita. Dos pases de 4 clases cada uno para que vivan juntas la experiencia de transformación. Porque los mejores journeys se viven acompañadas. ¡Oferta especial por tiempo limitado!",
+      "total_classes": 8,
+      "price_mxn": 1200,
+      "validity_days": 45,
+      "stripe_price_id": "price_1234567890_trae_amiga",
+      "variant": "promo",
+      "summary": ["2 pases de 4 clases", "Para ti + 1 invitada"],
+      "features": [
+        "2 pases de 4 clases c/u",
+        "Válido por 45 días",
+        "Pueden usar las clases juntas o por separado",
+        "Regalo sorpresa para ambas"
+      ],
+      "ctaText": "Invitar a mi amiga",
+      "isLimited": true
+    }
+  ]
+}
