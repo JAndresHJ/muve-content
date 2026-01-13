@@ -46,5 +46,26 @@
       "endTime": "09:50",
       "totalSpots": 20
     }
+  ],
+    "overrides": [
+    {
+      "id": "july-special-week-1",
+      "startsAt": "2026-07-01",
+      "endsAt": "2026-07-07",
+      "classes": [
+        {
+          "id": "funcional-wed-7pm-july",
+          "title": "Funcional",
+          "coach": "Luis",
+          "weekDay": 3,
+          "startTime": "19:00",
+          "endTime": "19:50",
+          "totalSpots": 22
+        }
+      ],
+      "disabledClassIds": [
+        "pilates-mat-mon-7am"
+      ]
+    }
   ]
 }
